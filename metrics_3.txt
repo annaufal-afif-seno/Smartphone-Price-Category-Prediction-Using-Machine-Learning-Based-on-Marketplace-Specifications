@@ -1,0 +1,11 @@
+====================================================
+  Metrik Evaluasi — XGBoost
+====================================================
+  Accuracy  : 0.8600
+  Precision : 0.8641  (weighted)
+  Recall    : 0.8600  (weighted)
+  F1-Score  : 0.8563  (weighted)
+  AUC       : 0.9636  (OvR weighted)
+  CV F1     : 0.7863  (5-fold GridSearchCV)
+  Best Params: {'learning_rate': 0.05, 'max_depth': 6, 'n_estimators': 100}
+====================================================

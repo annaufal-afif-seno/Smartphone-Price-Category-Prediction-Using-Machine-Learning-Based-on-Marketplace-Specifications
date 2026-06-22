@@ -1,0 +1,251 @@
+merek,model,ram_gb,storage_gb,usia_bulan,kondisi,baterai_pct,layar_inci,harga_listing_jt,kategori_harga
+Xiaomi,Redmi 13C,4,128,0,Baru,98.0,6.7,1.56,Menengah
+Xiaomi,Redmi 12C,3,64,12,Bekas Normal,79.0,6.7,0.78,Murah
+Samsung,Galaxy A35,8,256,0,Baru,100.0,6.6,4.69,Menengah Atas
+OPPO,OPPO A18,4,128,12,Bekas Normal,,6.56,0.99,Murah
+Vivo,Vivo Y27s,8,256,12,Bekas Normal,82.0,6.64,1.67,Menengah
+iPhone,iPhone 14 Pro,6,256,7,Bekas Mulus,88.0,6.1,13.61,Premium
+Realme,Realme C55,8,256,9,Bekas Mulus,86.0,,1.65,Menengah
+Realme,Realme C65,8,256,12,Bekas Normal,81.0,6.67,1.15,Murah
+Xiaomi,Redmi Note 12,4,128,21,Bekas Rusak Ringan,52.0,6.7,1.02,Murah
+Realme,Realme 11 Pro,8,256,12,Bekas Normal,70.0,6.7,2.71,Menengah
+Vivo,Vivo Y100,8,256,24,Bekas Rusak Ringan,57.0,6.67,1.53,Menengah
+Realme,Realme GT Neo 5,16,256,8,Bekas Mulus,87.0,6.74,5.35,Menengah Atas
+OPPO,OPPO A38,4,128,12,Bekas Normal,79.0,6.72,1.24,Murah
+Tecno,Spark 20 Pro,8,256,12,Bekas Normal,77.0,6.78,1.13,Murah
+OPPO,OPPO A78,8,256,12,Bekas Normal,73.0,6.43,2.24,Menengah
+Vivo,Vivo V29 Pro,12,256,4,Bekas Mulus,88.0,6.78,6.16,Premium
+Vivo,Vivo V29 Pro,12,256,10,Bekas Mulus,91.0,6.78,5.81,Menengah Atas
+Infinix,Hot 30i,4,64,5,Bekas Mulus,88.0,6.6,0.96,Murah
+Tecno,Spark 20 Pro,8,256,3,Bekas Mulus,94.0,6.78,1.55,Menengah
+OPPO,OPPO A78,8,256,19,Bekas Rusak Ringan,66.0,6.43,1.47,Murah
+Samsung,Galaxy S23,8,256,19,Bekas Rusak Ringan,55.0,6.1,5.05,Menengah Atas
+iPhone,iPhone 14 Pro,6,256,18,Bekas Normal,76.0,6.1,9.33,Premium
+Infinix,Hot 30,8,128,12,Bekas Normal,80.0,6.78,0.88,Murah
+Tecno,Spark 20 Pro,8,256,12,Bekas Normal,71.0,6.78,1.11,Murah
+Xiaomi,Poco X6,8,256,3,Bekas Mulus,93.0,6.67,3.78,Menengah Atas
+Infinix,Zero 30,12,256,24,Bekas Rusak Ringan,59.0,6.78,1.9,Menengah
+Infinix,Zero 30,12,256,12,Bekas Normal,75.0,6.78,2.77,Menengah
+Tecno,Phantom X2,12,256,22,Bekas Rusak Ringan,50.0,6.8,2.94,Menengah
+Infinix,Note 30 Pro,8,256,2,Baru,99.0,6.67,2.62,Menengah
+OPPO,OPPO Reno 10,8,256,18,Bekas Rusak Ringan,52.0,6.7,2.51,Menengah
+Samsung,Galaxy S24+,12,512,18,Bekas Rusak Ringan,54.0,6.7,6.85,Premium
+Xiaomi,Poco M6 Pro,8,256,3,Bekas Mulus,88.0,6.67,2.49,Menengah
+OPPO,OPPO A18,4,128,12,Bekas Normal,80.0,6.56,1.03,Murah
+iPhone,iPhone 15 Pro,8,256,21,Bekas Rusak Ringan,53.0,6.1,6.88,Premium
+Samsung,Galaxy S24+,12,512,3,Bekas Mulus,94.0,6.7,12.19,Premium
+Samsung,Galaxy S24 Ultra,12,512,12,Bekas Normal,73.0,6.8,10.57,Premium
+Samsung,Galaxy A54,8,256,18,Bekas Rusak Ringan,66.0,6.4,2.27,Menengah
+Infinix,Note 30 Pro,8,256,5,Bekas Mulus,96.0,6.67,2.3,Menengah
+Infinix,Hot 40,8,128,3,Bekas Mulus,97.0,6.78,1.2,Murah
+Xiaomi,Redmi 12,4,128,3,Baru,99.0,6.8,1.81,Menengah
+Infinix,Hot 30,8,128,18,Bekas Rusak Ringan,53.0,6.78,0.54,Murah
+Realme,Realme C55,8,256,12,Bekas Normal,73.0,6.72,1.23,Murah
+Tecno,Spark 20 Pro,8,256,3,Bekas Mulus,87.0,6.78,1.51,Menengah
+OPPO,OPPO Reno 11,8,256,18,Bekas Rusak Ringan,64.0,6.7,2.66,Menengah
+Xiaomi,Redmi 12,4,128,4,Baru,98.0,6.8,2.0,Menengah
+OPPO,OPPO Reno 10,8,256,10,Bekas Mulus,92.0,6.7,4.13,Menengah Atas
+iPhone,iPhone 13,4,128,23,Bekas Rusak Ringan,62.0,6.1,3.87,Menengah Atas
+iPhone,iPhone 11,4,64,17,Bekas Mulus,89.0,6.1,5.07,Menengah Atas
+Infinix,Note 30 Pro,8,256,7,Bekas Mulus,88.0,6.67,2.27,Menengah
+Tecno,Phantom X2,12,256,2,Baru,98.0,6.8,6.7,Premium
+Infinix,Note 30,8,256,12,Bekas Normal,70.0,6.78,1.44,Murah
+Samsung,Galaxy M14,4,64,18,Bekas Rusak Ringan,69.0,6.7,0.61,Murah
+OPPO,OPPO Reno 10,8,256,12,Bekas Mulus,88.0,6.7,4.37,Menengah Atas
+Samsung,Galaxy A55,8,256,12,Bekas Normal,80.0,6.6,3.63,Menengah Atas
+Tecno,Camon 20,8,256,7,Bekas Mulus,88.0,6.67,1.79,Menengah
+Vivo,Vivo V29 Pro,12,256,9,Bekas Mulus,87.0,6.78,5.63,Menengah Atas
+Vivo,Vivo V25,8,256,4,Bekas Mulus,85.0,6.44,3.53,Menengah Atas
+Xiaomi,Redmi 12,4,128,1,Baru,100.0,6.8,1.75,Menengah
+Realme,Realme C65,8,256,18,Bekas Rusak Ringan,61.0,6.67,0.78,Murah
+iPhone,iPhone 15 Pro,8,256,12,Bekas Normal,79.0,6.1,11.53,Premium
+Tecno,Spark 20,8,128,0,Baru,100.0,6.56,1.36,Murah
+Xiaomi,Redmi Note 13 Pro,8,256,3,Bekas Mulus,96.0,6.67,3.63,Menengah Atas
+Vivo,Vivo Y17s,4,64,6,Bekas Mulus,96.0,6.56,1.22,Murah
+OPPO,OPPO Find X6,16,512,12,Bekas Normal,84.0,6.74,8.53,Premium
+Samsung,Galaxy S23,8,256,3,Baru,99.0,6.1,10.87,Premium
+Realme,Realme C53,6,128,12,Bekas Normal,72.0,6.74,1.1,Murah
+iPhone,iPhone 14 Pro,6,256,13,Bekas Normal,71.0,6.1,10.27,Premium
+Xiaomi,Poco X5 Pro,8,256,12,Bekas Normal,79.0,6.67,2.92,Menengah
+iPhone,iPhone 15,6,128,7,Bekas Mulus,90.0,6.1,11.59,Premium
+Samsung,Galaxy A55,8,256,18,Bekas Rusak Ringan,57.0,6.6,2.59,Menengah
+Realme,Realme 11,8,256,12,Bekas Normal,79.0,6.43,1.93,Menengah
+OPPO,OPPO Reno 10,8,256,24,Bekas Rusak Ringan,55.0,6.7,2.49,Menengah
+Samsung,Galaxy A35,8,256,3,Bekas Mulus,97.0,6.6,3.9,Menengah Atas
+OPPO,OPPO Reno 11,8,256,3,Bekas Mulus,91.0,6.7,5.24,Menengah Atas
+Infinix,Hot 40,8,128,3,Bekas Mulus,90.0,6.78,1.17,Murah
+OPPO,OPPO A98,8,256,6,Bekas Mulus,91.0,6.72,3.71,Menengah Atas
+Samsung,Galaxy S24+,12,512,18,Bekas Rusak Ringan,61.0,6.7,6.83,Premium
+iPhone,iPhone 13,4,128,29,Bekas Normal,75.0,6.1,6.23,Premium
+Xiaomi,Redmi 13C,4,128,18,Bekas Rusak Ringan,55.0,6.7,0.67,Murah
+OPPO,OPPO Find X6,16,512,4,Baru,99.0,6.74,13.26,Premium
+Vivo,Vivo V29 Pro,12,256,11,Bekas Mulus,86.0,6.78,5.22,Menengah Atas
+OPPO,OPPO A17,3,64,9,Bekas Mulus,85.0,6.56,1.16,Murah
+Tecno,Spark 20 Pro,8,256,12,Bekas Normal,75.0,6.78,1.14,Murah
+Realme,Realme C53,6,128,12,Bekas Normal,81.0,6.74,1.14,Murah
+Infinix,Zero 30,12,256,9,Bekas Mulus,,6.78,3.33,Menengah Atas
+Vivo,Vivo Y100,8,256,12,Bekas Normal,76.0,6.67,2.17,Menengah
+Realme,Realme GT Neo 5,16,256,12,Bekas Normal,79.0,6.74,4.26,Menengah Atas
+iPhone,iPhone 13,4,128,12,Bekas Normal,74.0,6.1,6.04,Premium
+iPhone,iPhone 15,6,128,12,Bekas Normal,77.0,6.1,8.05,Premium
+OPPO,OPPO A58,8,128,12,Bekas Normal,80.0,6.72,1.45,Murah
+Tecno,Camon 19,6,128,12,Bekas Normal,71.0,6.8,1.12,Murah
+OPPO,OPPO Reno 10,8,256,12,Bekas Normal,82.0,6.7,3.21,Menengah Atas
+Samsung,Galaxy A35,8,256,0,Baru,100.0,6.6,4.92,Menengah Atas
+Samsung,Galaxy S24 Ultra,12,512,3,Bekas Mulus,96.0,6.8,16.41,Premium
+Infinix,Note 40,8,256,3,Bekas Mulus,,6.78,2.08,Menengah
+Xiaomi,Redmi 12C,3,64,12,Bekas Normal,72.0,6.7,0.84,Murah
+Tecno,Camon 20,8,256,11,Bekas Mulus,88.0,6.67,1.81,Menengah
+Xiaomi,Redmi Note 12,4,128,10,Bekas Mulus,,6.7,1.9,Menengah
+Vivo,Vivo V29 Pro,12,256,21,Bekas Rusak Ringan,69.0,6.78,3.08,Menengah Atas
+Infinix,Zero 30,12,256,11,Bekas Mulus,92.0,6.78,3.6,Menengah Atas
+Infinix,Hot 40,8,128,3,Bekas Mulus,95.0,6.78,1.17,Murah
+Tecno,Camon 20,8,256,6,Bekas Mulus,89.0,6.67,1.73,Menengah
+Vivo,Vivo Y36,8,128,8,Bekas Mulus,90.0,6.64,2.22,Menengah
+Samsung,Galaxy M14,4,64,6,Bekas Mulus,91.0,6.7,1.31,Murah
+OPPO,OPPO A58,8,128,3,Baru,99.0,6.72,2.78,Menengah
+iPhone,iPhone 14,6,128,6,Baru,99.0,6.1,12.27,Premium
+Samsung,Galaxy A25,8,256,18,Bekas Rusak Ringan,65.0,6.5,1.16,Murah
+Realme,Realme 11,8,256,9,Bekas Mulus,91.0,6.43,2.4,Menengah
+Tecno,Phantom X2,12,256,12,Bekas Normal,77.0,6.8,3.97,Menengah Atas
+iPhone,iPhone 15,6,128,9,Bekas Mulus,90.0,6.1,10.9,Premium
+iPhone,iPhone 13,4,128,26,Bekas Normal,84.0,6.1,5.38,Menengah Atas
+Tecno,Spark 20 Pro,8,256,0,Baru,100.0,6.78,2.05,Menengah
+Samsung,Galaxy A35,8,256,0,Baru,98.0,6.6,4.94,Menengah Atas
+Xiaomi,Xiaomi 13T,12,256,3,Baru,99.0,6.67,7.8,Premium
+Vivo,Vivo X90,12,256,9,Bekas Mulus,89.0,6.78,8.57,Premium
+iPhone,iPhone 14,6,128,5,Bekas Mulus,92.0,6.1,8.92,Premium
+Tecno,Phantom X2,12,256,2,Baru,98.0,6.8,7.58,Premium
+Samsung,Galaxy A55,8,256,12,Bekas Normal,73.0,6.6,3.82,Menengah Atas
+Xiaomi,Poco X5 Pro,8,256,10,Bekas Mulus,95.0,6.67,3.42,Menengah Atas
+OPPO,OPPO A58,8,128,7,Bekas Mulus,97.0,6.72,2.02,Menengah
+Xiaomi,Redmi 13C,4,128,12,Bekas Normal,74.0,6.7,0.87,Murah
+Samsung,Galaxy A35,8,256,18,Bekas Rusak Ringan,,6.6,2.01,Menengah
+OPPO,OPPO A18,4,128,0,Baru,98.0,6.56,1.82,Menengah
+Vivo,Vivo V25,8,256,22,Bekas Rusak Ringan,53.0,6.44,1.91,Menengah
+Samsung,Galaxy A55,8,256,3,Bekas Mulus,95.0,6.6,4.75,Menengah Atas
+Infinix,Zero 30,12,256,12,Bekas Normal,83.0,6.78,2.59,Menengah
+Infinix,Note 30 Pro,8,256,8,Bekas Mulus,95.0,6.67,2.22,Menengah
+Infinix,Hot 30i,4,64,12,Bekas Normal,72.0,6.6,0.72,Murah
+Vivo,Vivo Y17s,4,64,12,Bekas Normal,77.0,6.56,0.93,Murah
+Vivo,Vivo Y17s,4,64,6,Bekas Mulus,86.0,6.56,1.2,Murah
+iPhone,iPhone 15 Pro Max,8,256,10,Bekas Mulus,94.0,6.7,15.84,Premium
+Realme,Realme GT Neo 5,16,256,10,Bekas Mulus,90.0,6.74,5.05,Menengah Atas
+OPPO,OPPO A58,8,128,7,Bekas Mulus,90.0,6.72,1.99,Menengah
+Vivo,Vivo Y27s,8,256,12,Bekas Normal,71.0,6.64,1.5,Menengah
+iPhone,iPhone 13 Pro,6,128,10,Bekas Mulus,96.0,6.1,10.73,Premium
+Infinix,Note 30 Pro,8,256,3,Bekas Mulus,86.0,6.67,2.06,Menengah
+iPhone,iPhone 13,4,128,21,Bekas Normal,80.0,6.1,6.09,Premium
+Infinix,Hot 40,8,128,12,Bekas Normal,76.0,6.78,0.98,Murah
+Realme,Realme C53,6,128,10,Bekas Mulus,89.0,6.74,1.3,Murah
+OPPO,OPPO A98,8,256,6,Bekas Mulus,90.0,6.72,3.55,Menengah Atas
+Tecno,Spark 20 Pro,8,256,18,Bekas Rusak Ringan,56.0,6.78,0.77,Murah
+Infinix,Note 30,8,256,12,Bekas Mulus,97.0,6.78,1.66,Menengah
+Vivo,Vivo Y36,8,128,24,Bekas Rusak Ringan,56.0,6.64,1.02,Murah
+Realme,Realme 11 Pro,8,256,3,Bekas Mulus,96.0,6.7,3.61,Menengah Atas
+Vivo,Vivo Y27s,8,256,0,Baru,100.0,6.64,2.65,Menengah
+Xiaomi,Redmi Note 13,8,256,12,Bekas Normal,71.0,6.67,1.98,Menengah
+Vivo,Vivo Y36,8,128,10,Bekas Mulus,90.0,,1.89,Menengah
+Samsung,Galaxy S23,8,256,10,Bekas Mulus,86.0,6.1,9.33,Premium
+iPhone,iPhone 13,4,128,4,Bekas Mulus,,6.1,7.94,Premium
+Vivo,Vivo V25,8,256,1,Baru,98.0,6.44,4.65,Menengah Atas
+iPhone,iPhone 14,6,128,24,Bekas Normal,79.0,6.1,6.48,Premium
+Tecno,Camon 20,8,256,10,Bekas Mulus,89.0,6.67,1.81,Menengah
+iPhone,iPhone 14 Pro,6,256,4,Bekas Mulus,94.0,6.1,13.98,Premium
+Xiaomi,Redmi 12,4,128,19,Bekas Rusak Ringan,56.0,6.8,0.7,Murah
+Samsung,Galaxy M14,4,64,5,Bekas Mulus,93.0,6.7,1.16,Murah
+Samsung,Galaxy A05s,4,128,12,Bekas Mulus,92.0,6.7,1.39,Murah
+OPPO,OPPO A98,8,256,7,Bekas Mulus,96.0,6.72,4.08,Menengah Atas
+Samsung,Galaxy S24 Ultra,12,512,12,Bekas Normal,82.0,6.8,12.24,Premium
+OPPO,OPPO A18,4,128,3,Bekas Mulus,95.0,6.56,1.27,Murah
+Vivo,Vivo Y17s,4,64,12,Bekas Normal,70.0,6.56,0.88,Murah
+Vivo,Vivo V29,8,256,12,Bekas Normal,77.0,6.78,3.16,Menengah Atas
+Vivo,Vivo V25,8,256,12,Bekas Normal,78.0,,2.65,Menengah
+iPhone,iPhone 15 Pro,8,256,0,Baru,99.0,6.1,19.26,Premium
+OPPO,OPPO Reno 11 Pro,12,512,0,Baru,100.0,6.7,8.84,Premium
+Samsung,Galaxy A25,8,256,18,Bekas Rusak Ringan,68.0,6.5,1.17,Murah
+Xiaomi,Xiaomi 14,12,512,3,Bekas Mulus,89.0,6.36,9.41,Premium
+iPhone,iPhone 15,6,128,12,Bekas Normal,71.0,6.1,8.1,Premium
+iPhone,iPhone 13 Pro,6,128,6,Bekas Mulus,87.0,6.1,10.8,Premium
+Infinix,Note 40,8,256,3,Bekas Mulus,97.0,6.78,2.03,Menengah
+Infinix,Hot 30i,4,64,2,Baru,99.0,,1.1,Murah
+iPhone,iPhone 13,4,128,44,Bekas Rusak Ringan,50.0,6.1,3.6,Menengah Atas
+Tecno,Phantom X2,12,256,3,Bekas Mulus,88.0,6.8,5.76,Menengah Atas
+Infinix,Note 40,8,256,12,Bekas Normal,73.0,6.78,1.4,Murah
+Xiaomi,Redmi Note 13,8,256,18,Bekas Rusak Ringan,65.0,6.67,1.19,Murah
+OPPO,OPPO Reno 10,8,256,12,Bekas Normal,78.0,6.7,3.09,Menengah Atas
+iPhone,iPhone 13 Pro,6,128,6,Baru,98.0,6.1,14.23,Premium
+Xiaomi,Redmi Note 12,4,128,12,Bekas Normal,77.0,6.7,1.6,Menengah
+Vivo,Vivo Y100,8,256,12,Bekas Normal,76.0,6.67,2.24,Menengah
+Infinix,Hot 40,8,128,3,Bekas Mulus,91.0,6.78,1.14,Murah
+Tecno,Camon 19,6,128,12,Bekas Normal,83.0,6.8,0.96,Murah
+iPhone,iPhone 14,6,128,11,Bekas Mulus,85.0,6.1,8.94,Premium
+Vivo,Vivo V25,8,256,12,Bekas Normal,83.0,6.44,2.44,Menengah
+Tecno,Spark 20 Pro,8,256,3,Bekas Mulus,93.0,6.78,1.66,Menengah
+Realme,Realme GT Neo 5,16,256,8,Bekas Mulus,88.0,6.74,6.02,Premium
+OPPO,OPPO Reno 10,8,256,12,Bekas Normal,83.0,6.7,3.61,Menengah Atas
+Samsung,Galaxy A55,8,256,3,Bekas Mulus,96.0,6.6,5.28,Menengah Atas
+Realme,Realme GT Neo 5,16,256,5,Bekas Mulus,92.0,6.74,6.17,Premium
+Xiaomi,Redmi Note 13,8,256,12,Bekas Normal,83.0,6.67,1.69,Menengah
+iPhone,iPhone 15 Pro,8,256,3,Baru,98.0,6.1,19.22,Premium
+iPhone,iPhone 13 Pro,6,128,22,Bekas Rusak Ringan,52.0,6.1,5.72,Menengah Atas
+OPPO,OPPO Find X6,16,512,9,Bekas Mulus,95.0,6.74,9.35,Premium
+Realme,Realme C53,6,128,24,Bekas Rusak Ringan,67.0,6.74,0.69,Murah
+Vivo,Vivo V29 Pro,12,256,12,Bekas Normal,83.0,6.78,4.24,Menengah Atas
+Samsung,Galaxy S24+,12,512,3,Bekas Mulus,88.0,6.7,13.55,Premium
+iPhone,iPhone 15,6,128,24,Bekas Rusak Ringan,53.0,6.1,5.45,Menengah Atas
+Vivo,Vivo V25,8,256,18,Bekas Rusak Ringan,60.0,6.44,1.95,Menengah
+Vivo,Vivo Y100,8,256,9,Bekas Mulus,87.0,6.67,2.58,Menengah
+iPhone,iPhone 13 Pro,6,128,17,Bekas Normal,72.0,6.1,7.65,Premium
+Realme,Realme GT Neo 5,16,256,12,Bekas Normal,77.0,6.74,4.55,Menengah Atas
+Xiaomi,Poco X5,6,128,7,Bekas Mulus,92.0,6.67,2.5,Menengah
+Samsung,Galaxy A15,4,128,18,Bekas Rusak Ringan,59.0,6.5,0.96,Murah
+Xiaomi,Poco X6,8,256,0,Baru,100.0,6.67,4.42,Menengah Atas
+iPhone,iPhone 14 Pro,6,256,19,Bekas Normal,83.0,6.1,8.74,Premium
+iPhone,iPhone 11,4,64,24,Bekas Rusak Ringan,57.0,6.1,2.78,Menengah
+Realme,Realme 11,8,256,12,Bekas Normal,70.0,,2.02,Menengah
+iPhone,iPhone 12,4,64,4,Bekas Mulus,94.0,6.1,7.46,Premium
+Vivo,Vivo Y36,8,128,12,Bekas Normal,79.0,6.64,1.67,Menengah
+OPPO,OPPO A78,8,256,12,Bekas Normal,80.0,6.43,2.21,Menengah
+Xiaomi,Redmi Note 13 Pro,8,256,12,Bekas Normal,74.0,6.67,2.78,Menengah
+Samsung,Galaxy A54,8,256,12,Bekas Normal,71.0,6.4,3.7,Menengah Atas
+Vivo,Vivo X90,12,256,12,Bekas Normal,73.0,6.78,5.84,Menengah Atas
+Tecno,Phantom X2,12,256,20,Bekas Rusak Ringan,66.0,6.8,2.92,Menengah
+Vivo,Vivo Y17s,4,64,12,Bekas Normal,84.0,6.56,1.01,Murah
+Infinix,Note 30,8,256,20,Bekas Rusak Ringan,60.0,6.78,0.97,Murah
+Infinix,Hot 30,8,128,19,Bekas Rusak Ringan,57.0,6.78,0.63,Murah
+iPhone,iPhone 12,4,64,53,Bekas Rusak Ringan,61.0,6.1,2.56,Menengah
+iPhone,iPhone 12,4,64,4,Baru,98.0,6.1,9.04,Premium
+OPPO,OPPO Find X6,16,512,12,Bekas Normal,71.0,6.74,8.16,Premium
+Infinix,Hot 40,8,128,0,Baru,100.0,6.78,1.48,Murah
+Samsung,Galaxy S24+,12,512,12,Bekas Normal,,6.7,9.84,Premium
+iPhone,iPhone 13 Pro,6,128,4,Bekas Mulus,85.0,6.1,10.94,Premium
+Infinix,Note 40,8,256,3,Bekas Mulus,93.0,6.78,1.86,Menengah
+Infinix,Hot 30i,4,64,11,Bekas Mulus,91.0,6.6,0.88,Murah
+Xiaomi,Poco X5 Pro,8,256,23,Bekas Rusak Ringan,53.0,6.67,2.1,Menengah
+iPhone,iPhone 13 Pro,6,128,26,Bekas Rusak Ringan,51.0,6.1,5.84,Menengah Atas
+OPPO,OPPO A58,8,128,6,Bekas Mulus,90.0,6.72,1.93,Menengah
+Realme,Realme 12 Pro,8,256,12,Bekas Normal,70.0,6.7,2.83,Menengah
+OPPO,OPPO A17,3,64,24,Bekas Rusak Ringan,64.0,6.56,0.55,Murah
+OPPO,OPPO A58,8,128,12,Bekas Normal,70.0,6.72,1.67,Menengah
+OPPO,OPPO Reno 11,8,256,18,Bekas Rusak Ringan,52.0,6.7,2.67,Menengah
+OPPO,OPPO A38,4,128,12,Bekas Normal,75.0,6.72,1.28,Murah
+Samsung,Galaxy A05s,4,128,5,Bekas Mulus,87.0,6.7,1.56,Menengah
+Xiaomi,Xiaomi 14,12,512,3,Bekas Mulus,87.0,6.36,9.07,Premium
+OPPO,OPPO Reno 10,8,256,12,Bekas Normal,72.0,6.7,3.26,Menengah Atas
+Xiaomi,Redmi Note 13,8,256,12,Bekas Normal,81.0,6.67,1.68,Menengah
+iPhone,iPhone 15 Pro Max,8,256,12,Bekas Normal,77.0,6.7,12.1,Premium
+Samsung,Galaxy A55,8,256,12,Bekas Normal,,6.6,3.68,Menengah Atas
+Samsung,Galaxy A35,8,256,0,Baru,99.0,6.6,4.53,Menengah Atas
+Xiaomi,Redmi 12C,3,64,10,Bekas Mulus,86.0,6.7,1.09,Murah
+Vivo,Vivo X90,12,256,12,Bekas Normal,72.0,6.78,6.03,Premium
+Vivo,Vivo X90,12,256,12,Bekas Mulus,93.0,6.78,7.61,Premium
+Infinix,Zero 30,12,256,12,Bekas Normal,82.0,6.78,2.73,Menengah
+OPPO,OPPO A58,8,128,6,Bekas Mulus,91.0,6.72,2.03,Menengah
+Infinix,Hot 30i,4,64,4,Bekas Mulus,90.0,6.6,0.91,Murah
+OPPO,OPPO Reno 11 Pro,12,512,3,Bekas Mulus,95.0,6.7,7.0,Premium
+Samsung,Galaxy S24+,12,512,0,Baru,98.0,6.7,16.33,Premium
+Realme,Realme 12 Pro,8,256,12,Bekas Normal,79.0,6.7,3.16,Menengah Atas
+Realme,Realme C53,6,128,12,Bekas Normal,75.0,6.74,1.13,Murah
+iPhone,iPhone 14 Pro,6,256,19,Bekas Rusak Ringan,59.0,6.1,6.73,Premium
+Realme,Realme 11,8,256,11,Bekas Mulus,88.0,6.43,2.18,Menengah

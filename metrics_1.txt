@@ -1,0 +1,11 @@
+====================================================
+  Metrik Evaluasi — Decision Tree
+====================================================
+  Accuracy  : 0.8000
+  Precision : 0.8086  (weighted)
+  Recall    : 0.8000  (weighted)
+  F1-Score  : 0.7952  (weighted)
+  AUC       : 0.9155  (OvR weighted)
+  CV F1     : 0.6772  (5-fold GridSearchCV)
+  Best Params: {'max_depth': 10, 'min_samples_leaf': 6, 'min_samples_split': 15}
+====================================================

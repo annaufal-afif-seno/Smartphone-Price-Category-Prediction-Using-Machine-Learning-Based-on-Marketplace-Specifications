@@ -1,0 +1,8 @@
+ram_gb,storage_gb,usia_bulan,baterai_pct,layar_inci,kondisi_enc,merek_enc,rasio_ram_storage,skor_kondisi_baterai,ram_x_kondisi,usia_per_ram,kategori_aktual,kategori_prediksi,model,prob_prediksi
+4,128,26,84.0,6.1,2,7,0.03125,84.0,4,5.2,Menengah Atas,Premium,XGBoost,0.8519
+4,128,23,62.0,6.1,3,7,0.03125,0.0,0,4.6,Menengah Atas,Premium,XGBoost,0.5726
+8,256,12,70.0,6.74,2,2,0.03125,70.0,8,1.3333333333333333,Menengah,Murah,XGBoost,0.8006
+8,256,0,100.0,6.67,0,6,0.03125,300.0,24,0.0,Menengah Atas,Menengah,XGBoost,0.4704
+8,128,24,56.0,6.64,3,5,0.0625,0.0,0,2.6666666666666665,Murah,Menengah,XGBoost,0.824
+4,128,21,52.0,6.7,3,6,0.03125,0.0,0,4.2,Murah,Menengah Atas,XGBoost,0.4884
+6,128,10,89.0,6.74,1,2,0.046875,178.0,12,1.4285714285714286,Murah,Menengah,XGBoost,0.559

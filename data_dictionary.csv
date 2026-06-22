@@ -1,0 +1,14 @@
+kolom,tipe_data,tipe_data_raw,jumlah_unik,missing_sesudah,deskripsi,catatan
+merek,Kategori,category,8,0,"Merek smartphone (Xiaomi, Samsung, OPPO, dst.)",-
+model,Kategori,category,68,0,Model/tipe smartphone,-
+ram_gb,Integer,int64,6,0,Kapasitas RAM dalam GB,-
+storage_gb,Integer,int64,4,0,Kapasitas penyimpanan internal dalam GB,-
+usia_bulan,Integer,int64,26,0,Usia pemakaian perangkat dalam bulan (0 = baru),-
+kondisi,Kategori,category,4,0,Kondisi fisik perangkat (Baru/Bekas Mulus/Normal/Rusak Ringan),-
+baterai_pct,Float,float64,49,0,Kapasitas baterai tersisa dalam persen (%),Missing diisi median per kondisi
+layar_inci,Float,float64,15,0,Ukuran layar dalam inci,Missing diisi median per merek
+harga_listing_jt,Float,float64,209,0,Harga listing dalam jutaan rupiah,-
+kategori_harga,Kategori,category,4,0,Kategori harga (Murah/Menengah/Menengah Atas/Premium),-
+kondisi_enc,Integer,int64,4,0,"Ordinal encoding kondisi (0=Baru, 1=Bekas Mulus, 2=Bekas Normal, 3=Bekas Rusak Ringan)",Hasil encoding kondisi
+kategori_harga_enc,Integer,int64,4,0,"Ordinal encoding kategori harga (0=Murah, 1=Menengah, 2=Menengah Atas, 3=Premium)",Hasil encoding kategori_harga
+merek_enc,Integer,int64,8,0,Label encoding merek smartphone,Hasil encoding merek
